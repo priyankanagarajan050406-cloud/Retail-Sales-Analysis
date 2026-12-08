@@ -61,6 +61,8 @@ The project follows an end-to-end data analytics workflow using Excel, MySQL, Py
 ### Page 1: Sales Overview
 This dashboard provides an overview of retail sales performance, sales trends, total orders, and top-performing products.
 <img width="974" height="552" alt="Sales Overview" src="https://github.com/user-attachments/assets/1538a434-dd20-40b0-b5c6-78ee32368ba8" />
+<img width="1222" height="575" alt="Supply Chain Overview" src="https://github.com/user-attachments/assets/b143fd39-e991-4d66-9c2e-a2685e690b10" />
+
 ### Page 2: Customer & Operations
 This dashboard focuses on customer purchasing behavior and operational performance
 <img width="981" height="542" alt="Customer   Operations" src="https://github.com/user-attachments/assets/f3dfe803-7c48-4e21-a917-9694a4d44690" />
